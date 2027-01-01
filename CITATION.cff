@@ -2,7 +2,7 @@
 # Visit https://bit.ly/cffinit to generate yours today!
 
 cff-version: 1.2.0
-title: latex-credits
+title: contributor-credits
 version: 1.0.1
 date-released: '2026-11-20'
 message: >-
@@ -14,7 +14,9 @@ authors:
     family-names: Grossenbacher-Rieck
     email: bastian@rieck.me
     orcid: 'https://orcid.org/0000-0003-4335-0302'
-repository-code: 'https://github.com/Pseudomanifold/latex-credits'
+  - given-names: Jannis
+    family-names: Born
+repository: 'https://ctan.org/pkg/contributor-credits'
 abstract: >-
   A LaTeX package for generating CRediT (Contributor Role
   Taxonomy) statements

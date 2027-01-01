@@ -19,8 +19,21 @@ numeric contribution values. The taxonomy is described at
 
 \section{Installation}
 
-Copy \texttt{contributor-credits.sty} into the directory containing your document.
-Load it in the preamble:
+Version 1.0.1 is available on
+\href{https://ctan.org/pkg/contributor-credits}{CTAN} and in TeX Live.
+If you manage TeX Live with \texttt{tlmgr} and the package is missing, run
+\begin{verbatim}
+tlmgr install contributor-credits
+\end{verbatim}
+For a local installation, copy \texttt{contributor-credits.sty} into the
+directory containing your document.
+
+Overleaf is expected to include the package automatically with TeX Live
+2027. Existing projects keep their current TeX Live version, so select
+2027 in your project settings once available. Until then, upload
+\texttt{contributor-credits.sty} alongside your main \texttt{.tex} file.
+
+Load the package in the preamble.
 \begin{verbatim}
 \usepackage{contributor-credits}
 \end{verbatim}
@@ -169,11 +182,11 @@ The distribution includes these examples:
 \item \texttt{contributor-credits-example-granular.tex} (numeric heatmap and text),
 \item \texttt{contributor-credits-example-text.tex} (numeric text).
 \end{itemize}
-Compile them with \texttt{pdflatex} from the directory containing
-\texttt{contributor-credits.sty}.
+Compile each example with \texttt{pdflatex} after installing the package.
 
 The package and this documentation are distributed under the BSD
-3-Clause licence; see \texttt{LICENSE.md}. Source and issue tracker:
-\url{https://github.com/Pseudomanifold/latex-credits}.
+3-Clause licence (see \texttt{LICENSE.md}). The
+\href{https://ctan.org/pkg/contributor-credits}{CTAN package page}
+links to the source files and issue tracker.
 
 \end{document}

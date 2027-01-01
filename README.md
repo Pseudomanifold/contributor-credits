@@ -1,16 +1,52 @@
-# `latex-credits`: A LaTeX package for generating CRediT (Contributor Role Taxonomy) statements
+# `contributor-credits`: A LaTeX package for generating CRediT (Contributor Role Taxonomy) statements
 
 This is a simple LaTeX package for generating contributor role
 statements that can be easily included in a paper. The text of
 the roles follows [CRediT](https://credit.niso.org/).
 
-## Installation and Usage
+[CTAN](https://ctan.org/pkg/contributor-credits) hosts **version 1.0.1**
+(20 November 2026) and the manual.
 
-Download [contributor-credits.sty](contributor-credits.sty) from this repository (or clone the
-whole repository) and put it in your project. You may load the package
-using `\usepackage{contributor-credits}`.
+## Installation and usage
 
-## Documentation and CTAN upload
+Add this line before `\begin{document}` and compile as usual.
+
+```latex
+\usepackage{contributor-credits}
+```
+
+TeX Live already distributes the package. Overleaf is expected to include it
+with its [annual update](https://www.overleaf.com/blog/tex-live-2026-is-now-available)
+to TeX Live in August 2027.
+
+### If the package is missing
+
+- **Existing Overleaf project.** Overleaf keeps your project's current TeX Live
+  version. Once TeX Live 2027 is available, select it under **Settings → Compiler**.
+- **Local TeX Live installation.** If you manage packages with `tlmgr`, run
+  `tlmgr install contributor-credits` in a terminal.
+- **Manual installation.** If you can't upgrade or want to keep your current
+  setup, download [contributor-credits.sty](contributor-credits.sty) and place
+  it beside your main `.tex` file. This also works on Overleaf before the update.
+
+### Minimal example
+
+Declare each contributor with `\credit`, then print the statement with
+`\insertcreditsstatement`. The optional `skipempty` setting hides roles
+with no contributors.
+
+```latex
+\documentclass{article}
+\usepackage[skipempty]{contributor-credits}
+
+\begin{document}
+\credit{Alice}{Methodology, Software}
+\credit{Bob}{Software, Visualization}
+\insertcreditsstatement
+\end{document}
+```
+
+## Building the documentation and CTAN archive
 
 The [manual source](contributor-credits-doc.tex) covers named roles, numeric contributions,
 package options, and text statements. To build the PDF, run:
